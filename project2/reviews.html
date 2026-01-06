@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reviews & Testimonials - TechNeon</title>
+    <meta name="description" content="Read authentic reviews and testimonials from tech enthusiasts and industry experts.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="bg-container">
+        <div class="geometric-shape shape-1"></div>
+        <div class="geometric-shape shape-2"></div>
+        <div class="geometric-shape shape-3"></div>
+        <div class="particle-field"></div>
+        <div class="noise-overlay"></div>
+    </div>
+
+    <!-- Sticky Header -->
+    <header class="sticky-header">
+        <nav class="nav-container">
+            <div class="logo">
+                <span class="logo-text">TechNeon</span>
+                <div class="logo-glow"></div>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="explore.html" class="nav-link">Explore</a></li>
+                <li><a href="compare.html" class="nav-link">Compare</a></li>
+                <li><a href="reviews.html" class="nav-link active">Reviews</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="header-cta">
+                <button class="phone-cta-btn header-phone">
+                    <div class="phone-icon">📞</div>
+                    <span>Call Now</span>
+                    <div class="cta-glow"></div>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Floating Phone CTA -->
+    <div class="floating-phone-cta" id="floatingCTA">
+        <button class="phone-cta-btn floating-phone">
+            <div class="phone-icon">📞</div>
+            <div class="pulse-ring"></div>
+            <div class="cta-glow"></div>
+        </button>
+        <div class="radial-menu" id="radialMenu">
+            <div class="radial-option" data-action="sales">💼 Sales</div>
+            <div class="radial-option" data-action="support">🛠️ Support</div>
+            <div class="radial-option" data-action="info">ℹ️ Info</div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="reviews-hero">
+            <div class="hero-content">
+                <h1 class="page-title">Reviews & Testimonials</h1>
+                <p class="page-subtitle">Authentic feedback from tech enthusiasts and industry professionals</p>
+            </div>
+        </section>
+
+        <!-- Testimonials Wall -->
+        <section class="testimonials-wall">
+            <div class="wall-container">
+                <h2>What Our Community Says</h2>
+                <div class="testimonials-grid" id="testimonialsGrid">
+                    <div class="testimonial-card depth-1">
+                        <div class="testimonial-header">
+                            <div class="reviewer-avatar">👨‍💻</div>
+                            <div class="reviewer-info">
+                                <h4>Alex Chen</h4>
+                                <p>Software Engineer</p>
+                                <div class="rating">⭐⭐⭐⭐⭐</div>
+                            </div>
+                        </div>
+                        <div class="testimonial-content">
+                            <p>"TechNeon's reviews helped me choose the perfect laptop for development. Their in-depth analysis of performance metrics was exactly what I needed."</p>
+                        </div>
+                        <div class="testimonial-footer">
+                            <span class="review-date">2 weeks ago</span>
+                            <span class="verified-badge">✓ Verified Purchase</span>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card depth-2">
+                        <div class="testimonial-header">
+                            <div class="reviewer-avatar">👩‍🎨</div>
+                            <div class="reviewer-info">
+                                <h4>Sarah Johnson</h4>
+                                <p>Creative Director</p>
+                                <div class="rating">⭐⭐⭐⭐⭐</div>
+                            </div>
+                        </div>
+                        <div class="testimonial-content">
+                            <p>"The camera comparison section is incredible! I found the perfect smartphone for my photography work thanks to their detailed testing."</p>
+                        </div>
+                        <div class="testimonial-footer">
+                            <span class="review-date">1 month ago</span>
+                            <span class="verified-badge">✓ Verified Purchase</span>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card depth-3">
+                        <div class="testimonial-header">
+                            <div class="reviewer-avatar">👨‍🔬</div>
+                            <div class="reviewer-info">
+                                <h4>Dr. Michael Torres</h4>
+                                <p>Research Scientist</p>
+                                <div class="rating">⭐⭐⭐⭐⭐</div>
+                            </div>
+                        </div>
+                        <div class="testimonial-content">
+                            <p>"Exceptional technical depth in their reviews. The performance benchmarks and real-world testing scenarios are exactly what professionals need."</p>
+                        </div>
+                        <div class="testimonial-footer">
+                            <span class="review-date">3 weeks ago</span>
+                            <span class="verified-badge">✓ Verified Purchase</span>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card depth-1">
+                        <div class="testimonial-header">
+                            <div class="reviewer-avatar">👩‍💼</div>
+                            <div class="reviewer-info">
+                                <h4>Emma Rodriguez</h4>
+                                <p>Marketing Manager</p>
+                                <div class="rating">⭐⭐⭐⭐⭐</div>
+                            </div>
+                        </div>
+                        <div class="testimonial-content">
+                            <p>"The customer service team was incredibly helpful when I called for advice. They understood my needs perfectly and recommended the ideal tablet."</p>
+                        </div>
+                        <div class="testimonial-footer">
+                            <span class="review-date">1 week ago</span>
+                            <span class="verified-badge">✓ Verified Purchase</span>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card depth-2">
+                        <div class="testimonial-header">
+                            <div class="reviewer-avatar">👨‍🎮</div>
+                            <div class="reviewer-info">
+                                <h4>Jake Williams</h4>
+                                <p>Gaming Enthusiast</p>
+                                <div class="rating">⭐⭐⭐⭐⭐</div>
+                            </div>
+                        </div>
+                        <div class="testimonial-content">
+                            <p>"Best gaming hardware reviews on the web! Their frame rate testing and thermal analysis helped me build the perfect gaming setup."</p>
+                        </div>
+                        <div class="testimonial-footer">
+                            <span class="review-date">2 months ago</span>
+                            <span class="verified-badge">✓ Verified Purchase</span>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card depth-3">
+                        <div class="testimonial-header">
+                            <div class="reviewer-avatar">👩‍🏫</div>
+                            <div class="reviewer-info">
+                                <h4>Lisa Park</h4>
+                                <p>University Professor</p>
+                                <div class="rating">⭐⭐⭐⭐⭐</div>
+                            </div>
+                        </div>
+                        <div class="testimonial-content">
+                            <p>"I recommend TechNeon to all my students. Their educational approach to technology reviews makes complex topics accessible to everyone."</p>
+                        </div>
+                        <div class="testimonial-footer">
+                            <span class="review-date">1 month ago</span>
+                            <span class="verified-badge">✓ Verified Purchase</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Video Reviews Grid -->
+        <section class="video-reviews-section">
+            <div class="video-container">
+                <h2>Video Reviews</h2>
+                <div class="video-grid">
+                    <div class="video-card">
+                        <div class="video-thumbnail">
+                            <div class="play-button">▶️</div>
+                            <div class="video-duration">12:34</div>
+                        </div>
+                        <div class="video-info">
+                            <h4>iPhone 15 Pro Max Complete Review</h4>
+                            <p>In-depth analysis of Apple's flagship smartphone</p>
+                            <div class="video-stats">
+                                <span>👁️ 2.1M views</span>
+                                <span>👍 98% liked</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="video-card">
+                        <div class="video-thumbnail">
+                            <div class="play-button">▶️</div>
+                            <div class="video-duration">15:22</div>
+                        </div>
+                        <div class="video-info">
+                            <h4>MacBook Pro M3 Performance Test</h4>
+                            <p>Real-world performance benchmarks and comparisons</p>
+                            <div class="video-stats">
+                                <span>👁️ 1.8M views</span>
+                                <span>👍 96% liked</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="video-card">
+                        <div class="video-thumbnail">
+                            <div class="play-button">▶️</div>
+                            <div class="video-duration">8:45</div>
+                        </div>
+                        <div class="video-info">
+                            <h4>Best Wireless Headphones 2024</h4>
+                            <p>Audio quality comparison across top brands</p>
+                            <div class="video-stats">
+                                <span>👁️ 3.2M views</span>
+                                <span>👍 99% liked</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="video-card">
+                        <div class="video-thumbnail">
+                            <div class="play-button">▶️</div>
+                            <div class="video-duration">11:18</div>
+                        </div>
+                        <div class="video-info">
+                            <h4>Gaming Laptop Showdown</h4>
+                            <p>Frame rate testing and thermal performance analysis</p>
+                            <div class="video-stats">
+                                <span>👁️ 1.5M views</span>
+                                <span>👍 97% liked</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Metrics Section -->
+        <section class="metrics-section">
+            <div class="metrics-container">
+                <h2>Our Impact</h2>
+                <div class="metrics-grid">
+                    <div class="metric-card">
+                        <div class="metric-number" data-target="2500000">0</div>
+                        <div class="metric-label">Happy Customers</div>
+                        <div class="metric-icon">😊</div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-number" data-target="15000">0</div>
+                        <div class="metric-label">Products Reviewed</div>
+                        <div class="metric-icon">📱</div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-number" data-target="98">0</div>
+                        <div class="metric-label">Satisfaction Rate</div>
+                        <div class="metric-suffix">%</div>
+                        <div class="metric-icon">⭐</div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-number" data-target="24">0</div>
+                        <div class="metric-label">Expert Reviewers</div>
+                        <div class="metric-icon">👨‍💻</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Service Regions Map -->
+        <section class="service-map-section">
+            <div class="map-container">
+                <h2>Global Service Coverage</h2>
+                <div class="interactive-map">
+                    <div class="map-region north-america">
+                        <div class="region-node pulsating" data-region="na">
+                            <span class="node-label">North America</span>
+                            <span class="node-count">1.2M customers</span>
+                        </div>
+                    </div>
+                    <div class="map-region europe">
+                        <div class="region-node pulsating" data-region="eu">
+                            <span class="node-label">Europe</span>
+                            <span class="node-count">800K customers</span>
+                        </div>
+                    </div>
+                    <div class="map-region asia">
+                        <div class="region-node pulsating" data-region="asia">
+                            <span class="node-label">Asia Pacific</span>
+                            <span class="node-count">500K customers</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="coverage-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">50+</span>
+                        <span class="stat-label">Countries</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">24/7</span>
+                        <span class="stat-label">Support</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">15</span>
+                        <span class="stat-label">Languages</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trust Elements CTA -->
+        <section class="trust-cta-section">
+            <div class="trust-content">
+                <h3>Join Millions of Satisfied Customers</h3>
+                <p>Experience the difference that expert guidance makes in your tech decisions</p>
+                <div class="trust-badges">
+                    <div class="trust-badge">🏆 Industry Leader</div>
+                    <div class="trust-badge">🔒 Secure & Trusted</div>
+                    <div class="trust-badge">⚡ Fast Response</div>
+                </div>
+                <div class="trust-cta-group">
+                    <button class="phone-cta-btn trust-phone">
+                        <div class="phone-icon">📞</div>
+                        <span>Speak with Expert</span>
+                        <div class="cta-glow"></div>
+                    </button>
+                    <button class="btn-secondary">Read More Reviews</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bottom Banner -->
+        <section class="bottom-banner">
+            <div class="banner-content">
+                <div class="banner-text">
+                    <h4>Still Have Questions?</h4>
+                    <p>Our tech experts are standing by to help you make the perfect choice</p>
+                </div>
+                <div class="banner-cta">
+                    <button class="phone-cta-btn banner-phone motion-loop">
+                        <div class="phone-icon">📞</div>
+                        <span>Call Now</span>
+                        <div class="cta-glow"></div>
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Trust Modal -->
+    <div class="trust-modal" id="trustModal">
+        <div class="modal-content">
+            <button class="modal-close" id="trustModalClose">×</button>
+            <div class="trust-modal-content">
+                <h3>🔥 Limited Time: Free Expert Consultation</h3>
+                <p>Get personalized tech recommendations from our certified specialists</p>
+                <div class="consultation-benefits">
+                    <div class="benefit-item">✓ 30-minute free consultation</div>
+                    <div class="benefit-item">✓ Personalized recommendations</div>
+                    <div class="benefit-item">✓ No obligation to purchase</div>
+                    <div class="benefit-item">✓ Expert buying guidance</div>
+                </div>
+                <button class="phone-cta-btn modal-phone">
+                    <div class="phone-icon">📞</div>
+                    <span>Claim Free Consultation</span>
+                    <div class="cta-glow"></div>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

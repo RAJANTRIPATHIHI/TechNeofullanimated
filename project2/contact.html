@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - TechNeon</title>
+    <meta name="description" content="Get in touch with our tech experts for personalized advice and support.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="bg-container">
+        <div class="geometric-shape shape-1"></div>
+        <div class="geometric-shape shape-2"></div>
+        <div class="geometric-shape shape-3"></div>
+        <div class="particle-field"></div>
+        <div class="noise-overlay"></div>
+    </div>
+
+    <!-- Sticky Header -->
+    <header class="sticky-header">
+        <nav class="nav-container">
+            <div class="logo">
+                <span class="logo-text">TechNeon</span>
+                <div class="logo-glow"></div>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="explore.html" class="nav-link">Explore</a></li>
+                <li><a href="compare.html" class="nav-link">Compare</a></li>
+                <li><a href="reviews.html" class="nav-link">Reviews</a></li>
+                <li><a href="contact.html" class="nav-link active">Contact</a></li>
+            </ul>
+            <div class="header-cta">
+                <button class="phone-cta-btn header-phone">
+                    <div class="phone-icon">📞</div>
+                    <span>Call Now</span>
+                    <div class="cta-glow"></div>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Floating Phone CTA -->
+    <div class="floating-phone-cta" id="floatingCTA">
+        <button class="phone-cta-btn floating-phone">
+            <div class="phone-icon">📞</div>
+            <div class="pulse-ring"></div>
+            <div class="cta-glow"></div>
+        </button>
+        <div class="radial-menu" id="radialMenu">
+            <div class="radial-option" data-action="sales">💼 Sales</div>
+            <div class="radial-option" data-action="support">🛠️ Support</div>
+            <div class="radial-option" data-action="info">ℹ️ Info</div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Contact Hero -->
+        <section class="contact-hero">
+            <div class="hero-content">
+                <h1 class="page-title">Get Expert Tech Advice</h1>
+                <p class="page-subtitle">Connect with our specialists for personalized recommendations and support</p>
+                <div class="availability-indicator">
+                    <div class="status-dot online"></div>
+                    <span>Experts Available Now</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Form Section -->
+        <section class="contact-form-section">
+            <div class="form-container">
+                <div class="form-header">
+                    <h2>Send Us a Message</h2>
+                    <p>Tell us about your tech needs and we'll get back to you within 24 hours</p>
+                </div>
+                
+                <form class="contact-form" id="contactForm">
+                    <div class="progress-track">
+                        <div class="progress-step active" data-step="1">
+                            <span class="step-number">1</span>
+                            <span class="step-label">Contact Info</span>
+                        </div>
+                        <div class="progress-step" data-step="2">
+                            <span class="step-number">2</span>
+                            <span class="step-label">Your Needs</span>
+                        </div>
+                        <div class="progress-step" data-step="3">
+                            <span class="step-number">3</span>
+                            <span class="step-label">Preferences</span>
+                        </div>
+                    </div>
+
+                    <!-- Step 1: Contact Information -->
+                    <div class="form-step active" data-step="1">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        <div class="form-actions">
+                            <button type="button" class="btn-next" onclick="nextStep()">Next Step</button>
+                        </div>
+                    </div>
+
+                    <!-- Step 2: Tech Needs -->
+                    <div class="form-step" data-step="2">
+                        <div class="form-group">
+                            <label for="category">What are you looking for?</label>
+                            <select id="category" name="category">
+                                <option value="">Select a category</option>
+                                <option value="smartphone">📱 Smartphone</option>
+                                <option value="laptop">💻 Laptop</option>
+                                <option value="audio">🎧 Audio Equipment</option>
+                                <option value="wearable">⌚ Wearable Tech</option>
+                                <option value="gaming">🎮 Gaming Gear</option>
+                                <option value="other">🔧 Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="budget">Budget Range</label>
+                            <select id="budget" name="budget">
+                                <option value="">Select budget range</option>
+                                <option value="under-500">Under $500</option>
+                                <option value="500-1000">$500 - $1,000</option>
+                                <option value="1000-2000">$1,000 - $2,000</option>
+                                <option value="over-2000">Over $2,000</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Tell us about your specific needs</label>
+                            <textarea id="message" name="message" rows="4" placeholder="Describe what you'll be using the device for, any specific features you need, etc."></textarea>
+                        </div>
+                        <div class="form-actions">
+                            <button type="button" class="btn-back" onclick="prevStep()">Back</button>
+                            <button type="button" class="btn-next" onclick="nextStep()">Next Step</button>
+                        </div>
+                    </div>
+
+                    <!-- Step 3: Preferences -->
+                    <div class="form-step" data-step="3">
+                        <div class="form-group">
+                            <label>Preferred Contact Method</label>
+                            <div class="radio-group">
+                                <label class="radio-option">
+                                    <input type="radio" name="contact-method" value="phone">
+                                    <span class="radio-custom"></span>
+                                    📞 Phone Call
+                                </label>
+                                <label class="radio-option">
+                                    <input type="radio" name="contact-method" value="email" checked>
+                                    <span class="radio-custom"></span>
+                                    📧 Email
+                                </label>
+                                <label class="radio-option">
+                                    <input type="radio" name="contact-method" value="text">
+                                    <span class="radio-custom"></span>
+                                    💬 Text Message
+                                </label>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>Best Time to Contact</label>
+                            <div class="checkbox-group">
+                                <label class="checkbox-option">
+                                    <input type="checkbox" name="time-preference" value="morning">
+                                    <span class="checkbox-custom"></span>
+                                    🌅 Morning (9AM - 12PM)
+                                </label>
+                                <label class="checkbox-option">
+                                    <input type="checkbox" name="time-preference" value="afternoon">
+                                    <span class="checkbox-custom"></span>
+                                    ☀️ Afternoon (12PM - 5PM)
+                                </label>
+                                <label class="checkbox-option">
+                                    <input type="checkbox" name="time-preference" value="evening">
+                                    <span class="checkbox-custom"></span>
+                                    🌆 Evening (5PM - 8PM)
+                                </label>
+                            </div>
+                        </div>
+                        <div class="form-actions">
+                            <button type="button" class="btn-back" onclick="prevStep()">Back</button>
+                            <button type="submit" class="btn-submit">Send Message</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <!-- Live Availability Section -->
+        <section class="availability-section">
+            <div class="availability-container">
+                <div class="availability-header">
+                    <h3>Speak with an Expert Right Now</h3>
+                    <div class="live-indicator">
+                        <div class="status-dot online pulsing"></div>
+                        <span>3 Specialists Available</span>
+                    </div>
+                </div>
+                
+                <div class="dial-module">
+                    <div class="dial-display">
+                        <div class="dial-number" id="dialNumber">+1 (555) 123-TECH</div>
+                        <div class="dial-status">Ready to Connect</div>
+                    </div>
+                    <div class="dial-controls">
+                        <button class="dial-btn-large" id="callNowBtn">
+                            <div class="phone-icon-large">📞</div>
+                            <span>Call Now</span>
+                            <div class="waveform">
+                                <div class="wave"></div>
+                                <div class="wave"></div>
+                                <div class="wave"></div>
+                                <div class="wave"></div>
+                            </div>
+                        </button>
+                    </div>
+                    <div class="call-features">
+                        <div class="feature-item">
+                            <span class="feature-icon">⚡</span>
+                            <span>Instant Connection</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">🎯</span>
+                            <span>Expert Matching</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">🆓</span>
+                            <span>Free Consultation</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq-section">
+            <div class="faq-container">
+                <h2>Frequently Asked Questions</h2>
+                <div class="faq-accordion">
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>How quickly can I speak with an expert?</span>
+                            <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Our experts are available 24/7. During business hours, you can typically connect within 2-3 minutes. After hours, we guarantee a callback within 15 minutes.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Is the consultation really free?</span>
+                            <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Yes! Your first 30-minute consultation is completely free with no obligation to purchase. We believe in providing value upfront to help you make informed decisions.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>What kind of expertise do your specialists have?</span>
+                            <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Our team includes certified engineers, product specialists, and industry veterans with 5+ years of experience in consumer technology. Each specialist undergoes continuous training on the latest products.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Can you help with business technology needs?</span>
+                            <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Absolutely! We have dedicated business technology consultants who can help with enterprise solutions, bulk purchases, and custom technology implementations.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Do you offer support after purchase?</span>
+                            <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Yes! We provide ongoing support including setup assistance, troubleshooting, and optimization tips. Our relationship doesn't end at the sale.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Map Section -->
+        <section class="map-section">
+            <div class="map-container">
+                <h2>Visit Our Locations</h2>
+                <div class="map-embed">
+                    <div class="map-placeholder">
+                        <div class="map-routes">
+                            <div class="route-line route-1"></div>
+                            <div class="route-line route-2"></div>
+                            <div class="route-line route-3"></div>
+                        </div>
+                        <div class="location-markers">
+                            <div class="marker main-office">
+                                <div class="marker-dot"></div>
+                                <div class="marker-label">
+                                    <h4>Main Office</h4>
+                                    <p>123 Tech Street, Silicon Valley, CA</p>
+                                </div>
+                            </div>
+                            <div class="marker branch-office">
+                                <div class="marker-dot"></div>
+                                <div class="marker-label">
+                                    <h4>East Coast Branch</h4>
+                                    <p>456 Innovation Ave, New York, NY</p>
+                                </div>
+                            </div>
+                            <div class="marker service-center">
+                                <div class="marker-dot"></div>
+                                <div class="marker-label">
+                                    <h4>Service Center</h4>
+                                    <p>789 Support Blvd, Austin, TX</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="location-info">
+                    <div class="info-card">
+                        <h4>🏢 Main Office</h4>
+                        <p>Mon-Fri: 9AM-8PM<br>Sat-Sun: 10AM-6PM</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>📞 Phone Support</h4>
+                        <p>24/7 Available<br>+1 (555) 123-TECH</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>💬 Live Chat</h4>
+                        <p>Mon-Fri: 8AM-10PM<br>Instant Response</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Full-Width Call Section -->
+        <section class="full-call-section">
+            <div class="call-section-content">
+                <div class="call-text">
+                    <h2>Ready to Find Your Perfect Tech?</h2>
+                    <p>Don't waste time researching alone. Get expert guidance in minutes.</p>
+                </div>
+                <div class="oversized-dial">
+                    <button class="mega-call-btn" id="megaCallBtn">
+                        <div class="mega-phone-icon">📞</div>
+                        <span class="mega-call-text">Call Expert Now</span>
+                        <div class="mega-glow"></div>
+                    </button>
+                    <div class="call-benefits">
+                        <span>✓ Free Consultation</span>
+                        <span>✓ Instant Connection</span>
+                        <span>✓ Expert Matching</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sticky Floating CTA (increases size near footer) -->
+        <div class="sticky-floating-cta" id="stickyFloatingCTA">
+            <button class="phone-cta-btn sticky-phone">
+                <div class="phone-icon">📞</div>
+                <span>Call Now</span>
+                <div class="cta-glow"></div>
+            </button>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

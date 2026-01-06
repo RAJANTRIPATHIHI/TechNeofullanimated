@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compare Gadgets - TechNeon</title>
+    <meta name="description" content="Compare tech gadgets side-by-side with detailed specifications and expert analysis.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="bg-container">
+        <div class="geometric-shape shape-1"></div>
+        <div class="geometric-shape shape-2"></div>
+        <div class="geometric-shape shape-3"></div>
+        <div class="particle-field"></div>
+        <div class="noise-overlay"></div>
+    </div>
+
+    <!-- Sticky Header -->
+    <header class="sticky-header">
+        <nav class="nav-container">
+            <div class="logo">
+                <span class="logo-text">TechNeon</span>
+                <div class="logo-glow"></div>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="explore.html" class="nav-link">Explore</a></li>
+                <li><a href="compare.html" class="nav-link active">Compare</a></li>
+                <li><a href="reviews.html" class="nav-link">Reviews</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="header-cta">
+                <button class="phone-cta-btn header-phone">
+                    <div class="phone-icon">📞</div>
+                    <span>Call Now</span>
+                    <div class="cta-glow"></div>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Floating Phone CTA -->
+    <div class="floating-phone-cta" id="floatingCTA">
+        <button class="phone-cta-btn floating-phone">
+            <div class="phone-icon">📞</div>
+            <div class="pulse-ring"></div>
+            <div class="cta-glow"></div>
+        </button>
+        <div class="radial-menu" id="radialMenu">
+            <div class="radial-option" data-action="sales">💼 Sales</div>
+            <div class="radial-option" data-action="support">🛠️ Support</div>
+            <div class="radial-option" data-action="info">ℹ️ Info</div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Comparison Header -->
+        <section class="comparison-header">
+            <div class="header-content">
+                <h1 class="page-title">Compare Tech Gadgets</h1>
+                <p class="page-subtitle">Side-by-side analysis to help you make the perfect choice</p>
+                <div class="mode-toggle">
+                    <button class="toggle-btn active" data-mode="specs">📊 Specifications</button>
+                    <button class="toggle-btn" data-mode="performance">⚡ Performance</button>
+                    <button class="toggle-btn" data-mode="value">💰 Value</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Comparison Table -->
+        <section class="comparison-table-section">
+            <div class="comparison-container">
+                <div class="comparison-table">
+                    <div class="table-header">
+                        <div class="header-cell feature-header">Features</div>
+                        <div class="header-cell product-header">
+                            <div class="product-selector">
+                                <div class="product-image">📱</div>
+                                <h3>iPhone 15 Pro</h3>
+                                <p>$999</p>
+                            </div>
+                        </div>
+                        <div class="header-cell product-header">
+                            <div class="product-selector">
+                                <div class="product-image">📱</div>
+                                <h3>Samsung Galaxy S24</h3>
+                                <p>$899</p>
+                            </div>
+                        </div>
+                        <div class="header-cell product-header">
+                            <div class="product-selector">
+                                <div class="product-image">📱</div>
+                                <h3>Google Pixel 8 Pro</h3>
+                                <p>$999</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="table-body">
+                        <div class="comparison-row highlight-row" data-feature="display">
+                            <div class="feature-cell">
+                                <span class="feature-name">Display</span>
+                                <div class="animated-callout">🔥 Key Difference</div>
+                            </div>
+                            <div class="spec-cell winner">6.1" Super Retina XDR</div>
+                            <div class="spec-cell">6.2" Dynamic AMOLED</div>
+                            <div class="spec-cell">6.7" LTPO OLED</div>
+                        </div>
+
+                        <div class="comparison-row" data-feature="processor">
+                            <div class="feature-cell">
+                                <span class="feature-name">Processor</span>
+                            </div>
+                            <div class="spec-cell winner">A17 Pro</div>
+                            <div class="spec-cell">Snapdragon 8 Gen 3</div>
+                            <div class="spec-cell">Tensor G3</div>
+                        </div>
+
+                        <div class="comparison-row highlight-row" data-feature="camera">
+                            <div class="feature-cell">
+                                <span class="feature-name">Main Camera</span>
+                                <div class="animated-callout">📸 Photography Focus</div>
+                            </div>
+                            <div class="spec-cell">48MP f/1.78</div>
+                            <div class="spec-cell winner">200MP f/1.7</div>
+                            <div class="spec-cell">50MP f/1.68</div>
+                        </div>
+
+                        <div class="comparison-row" data-feature="battery">
+                            <div class="feature-cell">
+                                <span class="feature-name">Battery Life</span>
+                            </div>
+                            <div class="spec-cell">Up to 23 hours</div>
+                            <div class="spec-cell winner">Up to 28 hours</div>
+                            <div class="spec-cell">Up to 24 hours</div>
+                        </div>
+
+                        <div class="comparison-row highlight-row" data-feature="storage">
+                            <div class="feature-cell">
+                                <span class="feature-name">Storage Options</span>
+                                <div class="animated-callout">💾 Capacity Matters</div>
+                            </div>
+                            <div class="spec-cell">128GB - 1TB</div>
+                            <div class="spec-cell">256GB - 1TB</div>
+                            <div class="spec-cell winner">128GB - 1TB + Cloud</div>
+                        </div>
+
+                        <div class="comparison-row" data-feature="price">
+                            <div class="feature-cell">
+                                <span class="feature-name">Starting Price</span>
+                            </div>
+                            <div class="spec-cell">$999</div>
+                            <div class="spec-cell winner">$899</div>
+                            <div class="spec-cell">$999</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sticky Summary Strip -->
+                <div class="summary-strip">
+                    <div class="summary-content">
+                        <div class="summary-text">
+                            <h4>Comparison Summary</h4>
+                            <p>Samsung Galaxy S24 offers the best value with superior camera and battery life</p>
+                        </div>
+                        <div class="summary-cta">
+                            <button class="phone-cta-btn summary-phone enlarged">
+                                <div class="phone-icon">📞</div>
+                                <span>Get Expert Opinion</span>
+                                <div class="cta-glow"></div>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Detailed Comparison Sections -->
+        <section class="detailed-sections">
+            <!-- Performance Section -->
+            <div class="detail-section" id="performanceSection">
+                <h3>Performance Comparison</h3>
+                <div class="performance-charts">
+                    <div class="chart-item">
+                        <h4>CPU Performance</h4>
+                        <div class="performance-bar">
+                            <div class="bar-fill" style="width: 95%;">iPhone 15 Pro</div>
+                        </div>
+                        <div class="performance-bar">
+                            <div class="bar-fill" style="width: 88%;">Galaxy S24</div>
+                        </div>
+                        <div class="performance-bar">
+                            <div class="bar-fill" style="width: 82%;">Pixel 8 Pro</div>
+                        </div>
+                    </div>
+                    <div class="chart-item">
+                        <h4>Gaming Performance</h4>
+                        <div class="performance-bar">
+                            <div class="bar-fill" style="width: 92%;">iPhone 15 Pro</div>
+                        </div>
+                        <div class="performance-bar">
+                            <div class="bar-fill" style="width: 90%;">Galaxy S24</div>
+                        </div>
+                        <div class="performance-bar">
+                            <div class="bar-fill" style="width: 85%;">Pixel 8 Pro</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Camera Section -->
+            <div class="detail-section" id="cameraSection">
+                <h3>Camera Comparison</h3>
+                <div class="camera-samples">
+                    <div class="sample-grid">
+                        <div class="sample-item">
+                            <div class="sample-image">📷</div>
+                            <h5>Daylight Photos</h5>
+                            <div class="rating-bars">
+                                <div class="rating-bar">iPhone: ⭐⭐⭐⭐⭐</div>
+                                <div class="rating-bar">Samsung: ⭐⭐⭐⭐⭐</div>
+                                <div class="rating-bar">Pixel: ⭐⭐⭐⭐⭐</div>
+                            </div>
+                        </div>
+                        <div class="sample-item">
+                            <div class="sample-image">🌙</div>
+                            <h5>Night Mode</h5>
+                            <div class="rating-bars">
+                                <div class="rating-bar">iPhone: ⭐⭐⭐⭐⭐</div>
+                                <div class="rating-bar">Samsung: ⭐⭐⭐⭐⭐</div>
+                                <div class="rating-bar">Pixel: ⭐⭐⭐⭐⭐</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Recommendation Engine -->
+        <section class="recommendation-section">
+            <div class="recommendation-container">
+                <h3>Our Recommendation</h3>
+                <div class="recommendation-cards">
+                    <div class="rec-card best-overall">
+                        <div class="rec-badge">🏆 Best Overall</div>
+                        <div class="rec-product">
+                            <div class="rec-image">📱</div>
+                            <h4>iPhone 15 Pro</h4>
+                            <p>Perfect balance of performance, camera quality, and ecosystem integration</p>
+                        </div>
+                        <button class="rec-cta">Learn More</button>
+                    </div>
+                    <div class="rec-card best-value">
+                        <div class="rec-badge">💰 Best Value</div>
+                        <div class="rec-product">
+                            <div class="rec-image">📱</div>
+                            <h4>Samsung Galaxy S24</h4>
+                            <p>Excellent features at a competitive price point with superior battery life</p>
+                        </div>
+                        <button class="rec-cta">Learn More</button>
+                    </div>
+                    <div class="rec-card best-camera">
+                        <div class="rec-badge">📸 Best Camera</div>
+                        <div class="rec-product">
+                            <div class="rec-image">📱</div>
+                            <h4>Google Pixel 8 Pro</h4>
+                            <p>Unmatched computational photography and AI-enhanced features</p>
+                        </div>
+                        <button class="rec-cta">Learn More</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Threshold Section -->
+        <section class="cta-threshold-section" id="ctaThreshold">
+            <div class="threshold-content">
+                <h3>Ready to Make Your Decision?</h3>
+                <p>Speak with our experts to get personalized recommendations based on your specific needs</p>
+                <div class="threshold-cta-group">
+                    <button class="phone-cta-btn threshold-phone">
+                        <div class="phone-icon">📞</div>
+                        <span>Call Expert Now</span>
+                        <div class="cta-glow"></div>
+                    </button>
+                    <button class="btn-secondary">Download Comparison</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

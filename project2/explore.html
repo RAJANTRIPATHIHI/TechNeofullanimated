@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Gadgets - TechNeon</title>
+    <meta name="description" content="Explore our comprehensive collection of tech gadgets with advanced filtering and search capabilities.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="bg-container">
+        <div class="geometric-shape shape-1"></div>
+        <div class="geometric-shape shape-2"></div>
+        <div class="geometric-shape shape-3"></div>
+        <div class="particle-field"></div>
+        <div class="noise-overlay"></div>
+    </div>
+
+    <!-- Sticky Header -->
+    <header class="sticky-header">
+        <nav class="nav-container">
+            <div class="logo">
+                <span class="logo-text">TechNeon</span>
+                <div class="logo-glow"></div>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="explore.html" class="nav-link active">Explore</a></li>
+                <li><a href="compare.html" class="nav-link">Compare</a></li>
+                <li><a href="reviews.html" class="nav-link">Reviews</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="header-cta">
+                <button class="phone-cta-btn header-phone">
+                    <div class="phone-icon">📞</div>
+                    <span>Call Now</span>
+                    <div class="cta-glow"></div>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Floating Phone CTA -->
+    <div class="floating-phone-cta" id="floatingCTA">
+        <button class="phone-cta-btn floating-phone">
+            <div class="phone-icon">📞</div>
+            <div class="pulse-ring"></div>
+            <div class="cta-glow"></div>
+        </button>
+        <div class="radial-menu" id="radialMenu">
+            <div class="radial-option" data-action="sales">💼 Sales</div>
+            <div class="radial-option" data-action="support">🛠️ Support</div>
+            <div class="radial-option" data-action="info">ℹ️ Info</div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Filter Section -->
+        <section class="filter-section">
+            <div class="filter-container">
+                <h1 class="page-title">Explore Tech Gadgets</h1>
+                <div class="filter-bar">
+                    <div class="filter-group">
+                        <label>Category</label>
+                        <div class="filter-chips">
+                            <button class="filter-chip active" data-filter="all">All</button>
+                            <button class="filter-chip" data-filter="smartphones">📱 Smartphones</button>
+                            <button class="filter-chip" data-filter="laptops">💻 Laptops</button>
+                            <button class="filter-chip" data-filter="audio">🎧 Audio</button>
+                            <button class="filter-chip" data-filter="wearables">⌚ Wearables</button>
+                            <button class="filter-chip" data-filter="gaming">🎮 Gaming</button>
+                        </div>
+                    </div>
+                    <div class="filter-group">
+                        <label>Price Range</label>
+                        <div class="filter-chips">
+                            <button class="filter-chip" data-price="budget">$ Budget</button>
+                            <button class="filter-chip" data-price="mid">$$ Mid-range</button>
+                            <button class="filter-chip" data-price="premium">$$$ Premium</button>
+                        </div>
+                    </div>
+                    <div class="filter-cta">
+                        <button class="phone-cta-btn filter-phone">
+                            <div class="phone-icon">📞</div>
+                            <span>Get Help</span>
+                            <div class="cta-glow"></div>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Products Grid -->
+        <section class="products-grid-section">
+            <div class="products-container">
+                <div class="products-grid" id="productsGrid">
+                    <!-- Smartphone Products -->
+                    <div class="product-card" data-category="smartphones" data-price="premium">
+                        <div class="product-image">📱</div>
+                        <div class="product-info">
+                            <h3>iPhone 15 Pro Max</h3>
+                            <p class="product-price">$1,199</p>
+                            <p class="product-description">Latest flagship with titanium design and advanced camera system</p>
+                            <div class="product-rating">⭐⭐⭐⭐⭐</div>
+                        </div>
+                        <div class="product-actions">
+                            <button class="btn-primary">View Details</button>
+                            <button class="btn-secondary">Quick View</button>
+                        </div>
+                        <div class="card-glow"></div>
+                    </div>
+
+                    <div class="product-card" data-category="smartphones" data-price="mid">
+                        <div class="product-image">📱</div>
+                        <div class="product-info">
+                            <h3>Google Pixel 8</h3>
+                            <p class="product-price">$699</p>
+                            <p class="product-description">AI-powered photography and pure Android experience</p>
+                            <div class="product-rating">⭐⭐⭐⭐⭐</div>
+                        </div>
+                        <div class="product-actions">
+                            <button class="btn-primary">View Details</button>
+                            <button class="btn-secondary">Quick View</button>
+                        </div>
+                        <div class="card-glow"></div>
+                    </div>
+
+                    <!-- Laptop Products -->
+                    <div class="product-card" data-category="laptops" data-price="premium">
+                        <div class="product-image">💻</div>
+                        <div class="product-info">
+                            <h3>MacBook Pro M3</h3>
+                            <p class="product-price">$1,999</p>
+                            <p class="product-description">Professional laptop with M3 chip and stunning display</p>
+                            <div class="product-rating">⭐⭐⭐⭐⭐</div>
+                        </div>
+                        <div class="product-actions">
+                            <button class="btn-primary">View Details</button>
+                            <button class="btn-secondary">Quick View</button>
+                        </div>
+                        <div class="card-glow"></div>
+                    </div>
+
+                    <div class="product-card" data-category="laptops" data-price="mid">
+                        <div class="product-image">💻</div>
+                        <div class="product-info">
+                            <h3>Dell XPS 13</h3>
+                            <p class="product-price">$999</p>
+                            <p class="product-description">Ultrabook with premium build and excellent performance</p>
+                            <div class="product-rating">⭐⭐⭐⭐⭐</div>
+                        </div>
+                        <div class="product-actions">
+                            <button class="btn-primary">View Details</button>
+                            <button class="btn-secondary">Quick View</button>
+                        </div>
+                        <div class="card-glow"></div>
+                    </div>
+
+                    <!-- Audio Products -->
+                    <div class="product-card" data-category="audio" data-price="premium">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <h3>Sony WH-1000XM5</h3>
+                            <p class="product-price">$399</p>
+                            <p class="product-description">Industry-leading noise cancellation and premium sound</p>
+                            <div class="product-rating">⭐⭐⭐⭐⭐</div>
+                        </div>
+                        <div class="product-actions">
+                            <button class="btn-primary">View Details</button>
+                            <button class="btn-secondary">Quick View</button>
+                        </div>
+                        <div class="card-glow"></div>
+                    </div>
+
+                    <div class="product-card" data-category="audio" data-price="budget">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <h3>Audio-Technica ATH-M50x</h3>
+                            <p class="product-price">$149</p>
+                            <p class="product-description">Professional studio headphones with exceptional clarity</p>
+                            <div class="product-rating">⭐⭐⭐⭐⭐</div>
+                        </div>
+                        <div class="product-actions">
+                            <button class="btn-primary">View Details</button>
+                            <button class="btn-secondary">Quick View</button>
+                        </div>
+                        <div class="card-glow"></div>
+                    </div>
+
+                    <!-- Wearables -->
+                    <div class="product-card" data-category="wearables" data-price="premium">
+                        <div class="product-image">⌚</div>
+                        <div class="product-info">
+                            <h3>Apple Watch Ultra 2</h3>
+                            <p class="product-price">$799</p>
+                            <p class="product-description">Ultimate sports watch with titanium case and advanced features</p>
+                            <div class="product-rating">⭐⭐⭐⭐⭐</div>
+                        </div>
+                        <div class="product-actions">
+                            <button class="btn-primary">View Details</button>
+                            <button class="btn-secondary">Quick View</button>
+                        </div>
+                        <div class="card-glow"></div>
+                    </div>
+
+                    <div class="product-card" data-category="wearables" data-price="mid">
+                        <div class="product-image">⌚</div>
+                        <div class="product-info">
+                            <h3>Samsung Galaxy Watch 6</h3>
+                            <p class="product-price">$329</p>
+                            <p class="product-description">Comprehensive health tracking with sleek design</p>
+                            <div class="product-rating">⭐⭐⭐⭐⭐</div>
+                        </div>
+                        <div class="product-actions">
+                            <button class="btn-primary">View Details</button>
+                            <button class="btn-secondary">Quick View</button>
+                        </div>
+                        <div class="card-glow"></div>
+                    </div>
+
+                    <!-- Gaming -->
+                    <div class="product-card" data-category="gaming" data-price="premium">
+                        <div class="product-image">🎮</div>
+                        <div class="product-info">
+                            <h3>PlayStation 5</h3>
+                            <p class="product-price">$499</p>
+                            <p class="product-description">Next-gen gaming console with lightning-fast SSD</p>
+                            <div class="product-rating">⭐⭐⭐⭐⭐</div>
+                        </div>
+                        <div class="product-actions">
+                            <button class="btn-primary">View Details</button>
+                            <button class="btn-secondary">Quick View</button>
+                        </div>
+                        <div class="card-glow"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Timeline Section -->
+        <section class="timeline-section">
+            <div class="timeline-container">
+                <h2>Evolution of Technology</h2>
+                <div class="timeline-scroller">
+                    <div class="timeline-track">
+                        <div class="timeline-item">
+                            <div class="timeline-year">2020</div>
+                            <div class="timeline-content">
+                                <h4>5G Revolution</h4>
+                                <p>First widespread 5G smartphone adoption</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">2021</div>
+                            <div class="timeline-content">
+                                <h4>M1 Chip Launch</h4>
+                                <p>Apple's transition to custom silicon</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">2022</div>
+                            <div class="timeline-content">
+                                <h4>Foldable Mainstream</h4>
+                                <p>Foldable phones become consumer-ready</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">2023</div>
+                            <div class="timeline-content">
+                                <h4>AI Integration</h4>
+                                <p>AI features in everyday devices</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">2024</div>
+                            <div class="timeline-content">
+                                <h4>Spatial Computing</h4>
+                                <p>AR/VR becomes mainstream</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Quick View Modal -->
+    <div class="quick-view-modal" id="quickViewModal">
+        <div class="modal-content">
+            <button class="modal-close" id="quickViewClose">×</button>
+            <div class="quick-view-content">
+                <div class="quick-view-image">📱</div>
+                <div class="quick-view-info">
+                    <h3 id="quickViewTitle">Product Name</h3>
+                    <p id="quickViewPrice">$999</p>
+                    <div class="spec-diagram">
+                        <div class="spec-item">
+                            <span class="spec-label">Display</span>
+                            <span class="spec-value">6.7" OLED</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label">Storage</span>
+                            <span class="spec-value">256GB</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label">Camera</span>
+                            <span class="spec-value">48MP Triple</span>
+                        </div>
+                    </div>
+                    <button class="btn-primary">View Full Review</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CTA Slide-out Panel -->
+    <div class="cta-slideout" id="ctaSlideout">
+        <div class="slideout-content">
+            <h3>Need Expert Advice?</h3>
+            <p>Our tech specialists are ready to help you choose the perfect gadget</p>
+            <div class="slideout-actions">
+                <button class="phone-cta-btn slideout-phone">
+                    <div class="phone-icon">📞</div>
+                    <span>Call Now</span>
+                    <div class="cta-glow"></div>
+                </button>
+                <button class="btn-secondary" id="closeSlideout">Maybe Later</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
